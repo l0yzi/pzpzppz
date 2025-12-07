@@ -1,0 +1,39 @@
+.inputAR {
+  width: 340px;
+  height: 25px;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  line-height: normal;
+  text-align: left;
+  color: #ffffff;
+  font-size: 14px;
+  display: flex;
+}
+
+.inputAR input,
+button {
+  background: transparent;
+  border: none;
+  outline: none;
+}
+
+/* Стили для автозаполненных полей в Chrome, Safari, Edge */
+.inputAR input:-webkit-autofill,
+.inputAR input:-webkit-autofill:hover,
+.inputAR input:-webkit-autofill:focus,
+.inputAR input:-webkit-autofill:active {
+  -webkit-box-shadow: 0 0 0 1000px transparent inset !important;
+  -webkit-text-fill-color: #ffffff !important;
+  transition: background-color 5000s ease-in-out 0s;
+  border: none !important;
+  outline: none !important;
+}
+
+/* Стили для автозаполненных полей в Firefox */
+.inputAR input:autofill,
+.inputAR input:-moz-autofill {
+  background-color: transparent !important;
+  color: #ffffff !important;
+  border: none !important;
+  outline: none !important;
+}
